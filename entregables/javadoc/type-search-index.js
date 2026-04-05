@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"com.smarttask","l":"Accionable","k":"10"},{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.smarttask","l":"GestorTareas"},{"p":"com.smarttask","l":"SmartTask"},{"p":"com.smarttask","l":"Tarea"},{"p":"com.smarttask","l":"TareaNormal"},{"p":"com.smarttask","l":"TareaUrgente"}];updateSearchResults();
